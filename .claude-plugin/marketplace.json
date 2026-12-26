@@ -1,0 +1,44 @@
+{
+  "name": "central-plugins",
+  "description": "Zentraler Plugin-Marketplace: kuratierte Claude-Plugins, direkt aus ihren GitHub-Originalquellen.",
+  "owner": {
+    "name": "stemckealicia-design",
+    "url": "https://github.com/stemckealicia-design"
+  },
+  "plugins": [
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin"
+      },
+      "description": "Frontend-Design entwerfen, prüfen und verfeinern (/impeccable:impeccable), inklusive Design-Detektor.",
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "category": "design"
+    },
+    {
+      "name": "emil",
+      "source": {
+        "source": "github",
+        "repo": "emilkowalski/skills"
+      },
+      "description": "Skills von Emil Kowalski für Animation, Gesten, UI-Feinschliff und Design-Reviews.",
+      "homepage": "https://github.com/emilkowalski/skills",
+      "license": "MIT",
+      "category": "design"
+    },
+    {
+      "name": "taste-skill",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      },
+      "description": "Eigenständige Websites, Landingpages und Dashboards gestalten sowie klare Website-Texte schreiben.",
+      "homepage": "https://github.com/Leonxlnx/taste-skill",
+      "license": "MIT",
+      "category": "design"
+    }
+  ]
+}
