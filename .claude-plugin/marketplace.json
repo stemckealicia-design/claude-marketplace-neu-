@@ -11,7 +11,8 @@
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/pbakaus/impeccable.git",
-        "path": "plugin"
+        "path": "plugin",
+        "sha": "23bc80791c07cc1d34a3d7cac98b511fd7fa974b"
       },
       "description": "Frontend-Design entwerfen, prüfen und verfeinern (/impeccable:impeccable), inklusive Design-Detektor.",
       "homepage": "https://github.com/pbakaus/impeccable",
@@ -22,7 +23,8 @@
       "name": "emil",
       "source": {
         "source": "github",
-        "repo": "emilkowalski/skills"
+        "repo": "emilkowalski/skills",
+        "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
       },
       "description": "Skills von Emil Kowalski für Animation, Gesten, UI-Feinschliff und Design-Reviews.",
       "homepage": "https://github.com/emilkowalski/skills",
@@ -33,7 +35,8 @@
       "name": "taste-skill",
       "source": {
         "source": "github",
-        "repo": "Leonxlnx/taste-skill"
+        "repo": "Leonxlnx/taste-skill",
+        "sha": "033b4aa63209158a6a8dd90c8a20bc2e782efbca"
       },
       "description": "Eigenständige Websites, Landingpages und Dashboards gestalten sowie klare Website-Texte schreiben.",
       "homepage": "https://github.com/Leonxlnx/taste-skill",
