@@ -1,0 +1,4 @@
+out/
+.venv/
+sgx.ttf
+__pycache__/
